@@ -1,1 +1,1 @@
-Welcome to the IronChef wiki!
+- [Dev Notes](https://github.com/3Einstens/IronChef/wiki/Dev-Notes)
