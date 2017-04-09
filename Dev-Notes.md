@@ -1,1 +1,3 @@
-# Dev Notes
+# Log-In & Sign-In UI
+- For LogIn & SignIn UIs, currently, we are using Parse provided the User interface. To integrate Login/SignIn UIs, IronChef app uses DispatchActivity model. Details is is in the Parse documentation: http://docs.parseplatform.org/android/guide/#advanced-integration 
+- To support both non-login and login modes, we need to change to 3rd architecture which is described in the document.
