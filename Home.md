@@ -1,4 +1,4 @@
-- [Log-In & Sign-In UIs](https://github.com/3Einstens/IronChef/wiki/IronChef-Dev-Notes)
-- [Log-In & Sign-In UIs]
+- [Log-In & Sign-In UIs](https://github.com/3Einstens/IronChef/wiki/Log-In-&-Sign-In-UIs)
+- [Like Functionarities](https://github.com/3Einstens/IronChef/wiki/Like-Functionarities)
 
 
