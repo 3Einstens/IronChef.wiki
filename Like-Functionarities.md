@@ -4,12 +4,8 @@
 - `List<Like> likes()` - List of Likes. Get each user from Like.
 - `boolean doesUserLikeRecipe()` - Does current usre like this recipe?
 - `boolean boolean toggleLike()` - Toggle Like state for current user
+- `void like()` - Like the recipe by the current user
+- `void unlike()` - Unlike the recipe by the current user
 
 #### From Like - static methods
-- `static Like likeRecipe(Recipe recipe)`  - Like the Recipe (for Current User)
-- `static void unlikeRecipe(Recipe recipe)` - UnLike the Recipe (for Current User)
-
-NOTE: There are some others. But they might not be used or helper methods for other methods
-
-## ToDo
-- Query: Sort Recipes by number of Likes
+- Many static methods. But all actions could be done through Recipe instance.
