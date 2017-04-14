@@ -1,0 +1,3 @@
+- User can create a new recipe
+- User can complete a challenge (navigation from My List)
+- Compose will display a line at the top regarding the state if navigation from this screen is from My List screen
