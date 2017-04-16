@@ -5,4 +5,4 @@
 - [Compose UI](https://github.com/3Einstens/IronChef/wiki/Compose-UI)
 
 ### Models/Actions
-- [Recipe](https://github.com/3Einstens/IronChef/wiki/Like-Functionarities)
+- [Model/Actions](https://github.com/3Einstens/IronChef/wiki/Models-Actions)
