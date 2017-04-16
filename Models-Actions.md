@@ -13,6 +13,9 @@
 
 ### Challenge actions
 - `void getOwnChallenge(GetCallback<Challenge> callback)` - to get Challenge mdoel. If challege is null, nothing match
+- `void countChallenges(CountCallback callback)` - Get the count of challenges which are associated with this recipe
+- `void addChallenge(Challenge value)` - Add Challenge
+- `void removeChallenge(Challenge value)` - Remove Challenge
 
 ## Challenge Model
 - `getState()` - obtain state of challenge 0 - accpted, 1 - challenge completed.
